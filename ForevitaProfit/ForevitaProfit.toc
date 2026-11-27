@@ -1,0 +1,20 @@
+## Interface: 16001, 16000, 11508, 11507, 11506, 11505, 11504, 11503
+## Interface-Forever: 16001
+## Title: |cffc084fcForevita|rProfit
+## Notes: 1-300 profession leveling tracker, live material deficit calculator, custom crafting lists, and optimized farming routes for WoW Forever.
+## Notes-esES: Seguimiento de profesiones 1-300, calculo de deficit en vivo, lista de crafteo y rutas de farmeo optimizadas para WoW Forever.
+## Notes-esMX: Seguimiento de profesiones 1-300, calculo de deficit en vivo, lista de crafteo y rutas de farmeo optimizadas para WoW Forever.
+## Author: ForevitaProfit
+## Version: 1.0.0
+## IconTexture: Interface\Icons\INV_Misc_Gem_Amethyst_02
+## X-Category: Professions
+## X-License: MIT
+## SavedVariables: ForevitaProfitDB
+## OptionalDeps: GatherMate2, Routes, Auctionator, TomTom
+
+Locales.lua
+Data/ProfessionsData.lua
+Data/FarmRoutesData.lua
+Core.lua
+UI/MainFrame.lua
+UI/TrackerHUD.lua
